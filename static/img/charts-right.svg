@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with Ed-tech gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3730a3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.95" />
+      <stop offset="100%" style="stop-color:#f8fafc;stop-opacity:0.9" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="600" height="800" fill="url(#bgGradient)"/>
+  
+  <!-- Circuit board pattern overlay -->
+  <g opacity="0.1">
+    <rect x="50" y="50" width="2" height="100" fill="#00d4ff"/>
+    <rect x="100" y="30" width="100" height="2" fill="#00d4ff"/>
+    <rect x="250" y="80" width="2" height="150" fill="#00d4ff"/>
+    <rect x="150" y="200" width="200" height="2" fill="#00d4ff"/>
+    <rect x="400" y="120" width="2" height="80" fill="#00d4ff"/>
+    <rect x="500" y="300" width="2" height="120" fill="#00d4ff"/>
+    <circle cx="52" cy="150" r="4" fill="#00d4ff"/>
+    <circle cx="200" cy="32" r="4" fill="#00d4ff"/>
+    <circle cx="252" cy="230" r="4" fill="#00d4ff"/>
+    <circle cx="350" cy="202" r="4" fill="#00d4ff"/>
+    <circle cx="402" cy="200" r="4" fill="#00d4ff"/>
+    <circle cx="502" cy="420" r="4" fill="#00d4ff"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="300" y="60" text-anchor="middle" fill="#ffffff" font-size="26" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">📊 Ed-Tech Distribution Analytics</text>
+  <text x="300" y="85" text-anchor="middle" fill="#e2e8f0" font-size="14" font-family="'Segoe UI', Arial, sans-serif">K11 Software Solutions</text>
+  
+  <!-- Ed-tech Category Pie Chart -->
+  <rect x="50" y="120" width="240" height="200" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.3)" stroke-width="1" rx="15"/>
+  <text x="170" y="145" text-anchor="middle" fill="#1e293b" font-size="16" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">Book Categories</text>
+  
+  <circle cx="170" cy="220" r="65" fill="#e2e8f0" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <!-- Programming Books (35%) -->
+  <path d="M 170 155 A 65 65 0 0 1 215 186 L 170 220 Z" fill="#3b82f6" stroke="#ffffff" stroke-width="1"/>
+  <!-- Data Science & AI (25%) -->
+  <path d="M 215 186 A 65 65 0 0 1 215 254 L 170 220 Z" fill="#10b981" stroke="#ffffff" stroke-width="1"/>
+  <!-- Web Development (20%) -->
+  <path d="M 215 254 A 65 65 0 0 1 140 265 L 170 220 Z" fill="#f59e0b" stroke="#ffffff" stroke-width="1"/>
+  <!-- Advanced Topics (20%) -->
+  <path d="M 140 265 A 65 65 0 1 1 170 155 L 170 220 Z" fill="#ef4444" stroke="#ffffff" stroke-width="1"/>
+  
+  <!-- Legend -->
+  <rect x="65" y="270" width="12" height="12" fill="#3b82f6"/>
+  <text x="85" y="281" fill="#334155" font-size="11" font-family="'Segoe UI', Arial, sans-serif">Programming (35%)</text>
+  <rect x="65" y="285" width="12" height="12" fill="#10b981"/>
+  <text x="85" y="296" fill="#334155" font-size="11" font-family="'Segoe UI', Arial, sans-serif">Data Science (25%)</text>
+  <rect x="180" y="270" width="12" height="12" fill="#f59e0b"/>
+  <text x="200" y="281" fill="#334155" font-size="11" font-family="'Segoe UI', Arial, sans-serif">Web Dev (20%)</text>
+  <rect x="180" y="285" width="12" height="12" fill="#ef4444"/>
+  <text x="200" y="296" fill="#334155" font-size="11" font-family="'Segoe UI', Arial, sans-serif">Advanced (20%)</text>
+  
+  <!-- Monthly Sales Chart -->
+  <rect x="310" y="120" width="240" height="200" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.3)" stroke-width="1" rx="15"/>
+  <text x="430" y="145" text-anchor="middle" fill="#1e293b" font-size="16" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">Monthly Distribution</text>
+  
+  <!-- Chart Background -->
+  <rect x="330" y="160" width="200" height="120" fill="rgba(248,250,252,0.8)" stroke="rgba(226,232,240,0.5)" stroke-width="1"/>
+  
+  <!-- Bars with Ed-tech labels -->
+  <rect x="340" y="230" width="24" height="40" fill="#3b82f6" rx="2"/>
+  <text x="352" y="294" text-anchor="middle" fill="#64748b" font-size="9" font-family="'Segoe UI', Arial, sans-serif">PYTHON</text>
+  
+  <rect x="370" y="210" width="24" height="60" fill="#10b981" rx="2"/>
+  <text x="382" y="294" text-anchor="middle" fill="#64748b" font-size="9" font-family="'Segoe UI', Arial, sans-serif">AI/ML</text>
+  
+  <rect x="400" y="240" width="24" height="30" fill="#f59e0b" rx="2"/>
+  <text x="412" y="294" text-anchor="middle" fill="#64748b" font-size="9" font-family="'Segoe UI', Arial, sans-serif">DJANGO</text>
+  
+  <rect x="430" y="200" width="24" height="70" fill="#ef4444" rx="2"/>
+  <text x="442" y="294" text-anchor="middle" fill="#64748b" font-size="9" font-family="'Segoe UI', Arial, sans-serif">JAVA</text>
+  
+  <rect x="460" y="220" width="24" height="50" fill="#8b5cf6" rx="2"/>
+  <text x="472" y="294" text-anchor="middle" fill="#64748b" font-size="9" font-family="'Segoe UI', Arial, sans-serif">AWS</text>
+  
+  <rect x="490" y="235" width="24" height="35" fill="#06b6d4" rx="2"/>
+  <text x="502" y="294" text-anchor="middle" fill="#64748b" font-size="9" font-family="'Segoe UI', Arial, sans-serif">REACT</text>
+  
+  <!-- Financial Summary -->
+  <rect x="50" y="360" width="500" height="110" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.3)" stroke-width="1" rx="15"/>
+  <text x="300" y="385" text-anchor="middle" fill="#1e293b" font-size="18" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">📈 Ed-Tech Distribution Summary</text>
+  
+  <text x="170" y="420" text-anchor="middle" fill="#10b981" font-size="28" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">$47,892</text>
+  <text x="170" y="440" text-anchor="middle" fill="#64748b" font-size="14" font-family="'Segoe UI', Arial, sans-serif">Total Revenue</text>
+  <text x="170" y="455" text-anchor="middle" fill="#64748b" font-size="12" font-family="'Segoe UI', Arial, sans-serif">+15% from last month</text>
+  
+  <text x="430" y="420" text-anchor="middle" fill="#3b82f6" font-size="28" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">4,092</text>
+  <text x="430" y="440" text-anchor="middle" fill="#64748b" font-size="14" font-family="'Segoe UI', Arial, sans-serif">Books Distributed</text>
+  <text x="430" y="455" text-anchor="middle" fill="#64748b" font-size="12" font-family="'Segoe UI', Arial, sans-serif">Across all categories</text>
+  
+  <!-- Recent Ed-tech Transactions -->
+  <rect x="50" y="500" width="500" height="240" fill="url(#cardGradient)" stroke="rgba(255,255,255,0.3)" stroke-width="1" rx="15"/>
+  <text x="300" y="525" text-anchor="middle" fill="#1e293b" font-size="18" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">🔥 Recent Ed-Tech Distributions</text>
+  
+  <!-- Table Headers -->
+  <line x1="70" y1="545" x2="530" y2="545" stroke="rgba(226,232,240,0.8)" stroke-width="1"/>
+  <text x="100" y="565" fill="#64748b" font-size="14" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">Date</text>
+  <text x="200" y="565" fill="#64748b" font-size="14" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">Ed-Tech Category</text>
+  <text x="380" y="565" fill="#64748b" font-size="14" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">Book Title</text>
+  <text x="480" y="565" fill="#64748b" font-size="14" font-family="'Segoe UI', Arial, sans-serif" font-weight="bold">Amount</text>
+  
+  <!-- Table Rows with Ed-tech data -->
+  <text x="100" y="590" fill="#1e293b" font-size="12" font-family="'Segoe UI', Arial, sans-serif">Nov 18</text>
+  <text x="200" y="590" fill="#3b82f6" font-size="12" font-family="'Segoe UI', Arial, sans-serif" font-weight="600">Programming</text>
+  <text x="380" y="590" fill="#475569" font-size="11" font-family="'Segoe UI', Arial, sans-serif">Python Deep Learning</text>
+  <text x="480" y="590" fill="#10b981" font-size="12" font-family="'Segoe UI', Arial, sans-serif" font-weight="600">$2,450</text>
+  
+  <text x="100" y="615" fill="#1e293b" font-size="12" font-family="'Segoe UI', Arial, sans-serif">Nov 17</text>
+  <text x="200" y="615" fill="#10b981" font-size="12" font-family="'Segoe UI', Arial, sans-serif" font-weight="600">Data Science</text>
+  <text x="380" y="615" fill="#475569" font-size="11" font-family="'Segoe UI', Arial, sans-serif">TensorFlow Guide</text>
+  <text x="480" y="615" fill="#10b981" font-size="12" font-family="'Segoe UI', Arial, sans-serif" font-weight="600">$1,890</text>
+  
+  <text x="100" y="640" fill="#1e293b" font-size="12" font-family="'Segoe UI', Arial, sans-serif">Nov 16</text>
+  <text x="200" y="640" fill="#f59e0b" font-size="12" font-family="'Segoe UI', Arial, sans-serif" font-weight="600">Web Development</text>
+  <text x="380" y="640" fill="#475569" font-size="11" font-family="'Segoe UI', Arial, sans-serif">React Handbook</text>
+  <text x="480" y="640" fill="#10b981" font-size="12" font-family="'Segoe UI', Arial, sans-serif" font-weight="600">$1,670</text>
+  
+  <text x="100" y="665" fill="#1e293b" font-size="12" font-family="'Segoe UI', Arial, sans-serif">Nov 15</text>
+  <text x="200" y="665" fill="#ef4444" font-size="12" font-family="'Sege UI', Arial, sans-serif" font-weight="600">Advanced Topics</text>
+  <text x="380" y="665" fill="#475569" font-size="11" font-family="'Segue UI', Arial, sans-serif">Blockchain Basics</text>
+  <text x="480" y="665" fill="#10b981" font-size="12" font-family="'Segue UI', Arial, sans-serif" font-weight="600">$1,290</text>
+  
+  <text x="100" y="690" fill="#1e293b" font-size="12" font-family="'Segoe UI', Arial, sans-serif">Nov 14</text>
+  <text x="200" y="690" fill="#8b5cf6" font-size="12" font-family="'Segoe UI', Arial, sans-serif" font-weight="600">Cloud Computing</text>
+  <text x="380" y="690" fill="#475569" font-size="11" font-family="'Segoe UI', Arial, sans-serif">AWS Architecture</text>
+  <text x="480" y="690" fill="#10b981" font-size="12" font-family="'Segoe UI', Arial, sans-serif" font-weight="600">$2,180</text>
+  
+  <text x="100" y="715" fill="#1e293b" font-size="12" font-family="'Segoe UI', Arial, sans-serif">Nov 13</text>
+  <text x="200" y="715" fill="#06b6d4" font-size="12" font-family="'Segoe UI', Arial, sans-serif" font-weight="600">JavaScript</text>
+  <text x="380" y="715" fill="#475569" font-size="11" font-family="'Segoe UI', Arial, sans-serif">Node.js Complete</text>
+  <text x="480" y="715" fill="#10b981" font-size="12" font-family="'Segoe UI', Arial, sans-serif" font-weight="600">$1,950</text>
+</svg>

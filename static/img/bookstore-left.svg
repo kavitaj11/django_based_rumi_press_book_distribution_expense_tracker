@@ -1,0 +1,128 @@
+<svg width="600" height="800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3730a3;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="shelfGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#374151;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1f2937;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="600" height="800" fill="url(#bgGradient)"/>
+  
+  <!-- Modern bookshelf structure -->
+  <rect x="50" y="100" width="500" height="15" fill="url(#shelfGradient)" stroke="#9ca3af" stroke-width="1"/>
+  <rect x="50" y="250" width="500" height="15" fill="url(#shelfGradient)" stroke="#9ca3af" stroke-width="1"/>
+  <rect x="50" y="400" width="500" height="15" fill="url(#shelfGradient)" stroke="#9ca3af" stroke-width="1"/>
+  <rect x="50" y="550" width="500" height="15" fill="url(#shelfGradient)" stroke="#9ca3af" stroke-width="1"/>
+  <rect x="50" y="700" width="500" height="15" fill="url(#shelfGradient)" stroke="#9ca3af" stroke-width="1"/>
+  
+  <!-- First Shelf: Programming Languages -->
+  <rect x="60" y="50" width="28" height="135" fill="#dc2626" stroke="#b91c1c" stroke-width="1"/>
+  <text x="74" y="120" fill="white" font-size="7" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 74 120)">PYTHON</text>
+  
+  <rect x="92" y="45" width="25" height="140" fill="#2563eb" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="104" y="115" fill="white" font-size="7" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 104 115)">JAVA</text>
+  
+  <rect x="120" y="55" width="30" height="130" fill="#059669" stroke="#047857" stroke-width="1"/>
+  <text x="135" y="120" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 135 120)">JAVASCRIPT</text>
+  
+  <rect x="155" y="40" width="26" height="145" fill="#7c3aed" stroke="#6d28d9" stroke-width="1"/>
+  <text x="168" y="112" fill="white" font-size="7" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 168 112)">C++</text>
+  
+  <rect x="185" y="50" width="32" height="135" fill="#ea580c" stroke="#c2410c" stroke-width="1"/>
+  <text x="201" y="117" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 201 117)">REACT</text>
+  
+  <!-- Second Shelf: Data Science and AI -->
+  <rect x="70" y="195" width="30" height="140" fill="#be123c" stroke="#9f1239" stroke-width="1"/>
+  <text x="85" y="265" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 85 265)">DATA SCI</text>
+  
+  <rect x="105" y="185" width="28" height="150" fill="#1e40af" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="119" y="260" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 119 260)">AI ML</text>
+  
+  <rect x="138" y="200" width="26" height="135" fill="#059669" stroke="#047857" stroke-width="1"/>
+  <text x="151" y="267" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 151 267)">PANDAS</text>
+  
+  <rect x="168" y="190" width="32" height="145" fill="#7c3aed" stroke="#6d28d9" stroke-width="1"/>
+  <text x="184" y="262" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 184 262)">TENSORFLOW</text>
+  
+  <rect x="204" y="205" width="26" height="130" fill="#dc2626" stroke="#b91c1c" stroke-width="1"/>
+  <text x="217" y="270" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 217 270)">PYTORCH</text>
+  
+  <!-- Third Shelf: Web Development and Cloud -->
+  <rect x="65" y="345" width="30" height="140" fill="#0891b2" stroke="#0e7490" stroke-width="1"/>
+  <text x="80" y="415" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 80 415)">HTML CSS</text>
+  
+  <rect x="99" y="355" width="28" height="130" fill="#ea580c" stroke="#c2410c" stroke-width="1"/>
+  <text x="113" y="420" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 113 420)">DJANGO</text>
+  
+  <rect x="131" y="340" width="25" height="145" fill="#2563eb" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="143" y="412" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 143 412)">AWS</text>
+  
+  <rect x="160" y="350" width="32" height="135" fill="#be123c" stroke="#9f1239" stroke-width="1"/>
+  <text x="176" y="417" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 176 417)">DOCKER</text>
+  
+  <rect x="196" y="360" width="28" height="125" fill="#7c3aed" stroke="#6d28d9" stroke-width="1"/>
+  <text x="210" y="422" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 210 422)">KUBERNETES</text>
+  
+  <!-- Fourth Shelf: Advanced Topics -->
+  <rect x="75" y="495" width="32" height="140" fill="#059669" stroke="#047857" stroke-width="1"/>
+  <text x="91" y="565" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 91 565)">ALGORITHMS</text>
+  
+  <rect x="111" y="505" width="28" height="130" fill="#dc2626" stroke="#b91c1c" stroke-width="1"/>
+  <text x="125" y="570" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 125 570)">SECURITY</text>
+  
+  <rect x="143" y="490" width="30" height="145" fill="#1e40af" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="158" y="562" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 158 562)">BLOCKCHAIN</text>
+  
+  <rect x="177" y="500" width="26" height="135" fill="#ea580c" stroke="#c2410c" stroke-width="1"/>
+  <text x="190" y="567" fill="white" font-size="6" font-family="Arial, sans-serif" font-weight="bold" transform="rotate(-90 190 567)">IOT</text>
+  
+  <!-- Modern desk setup -->
+  <rect x="350" y="600" width="200" height="80" fill="#374151" stroke="#6b7280" stroke-width="2" rx="10"/>
+  <rect x="360" y="580" width="180" height="20" fill="#4b5563" stroke="#6b7280" stroke-width="1" rx="5"/>
+  
+  <!-- Stack of Ed-tech books on desk -->
+  <rect x="380" y="560" width="140" height="12" fill="#dc2626" stroke="#b91c1c" stroke-width="1"/>
+  <text x="390" y="568" fill="white" font-size="8" font-family="Arial, sans-serif" font-weight="bold">PYTHON GUIDE</text>
+  
+  <rect x="385" y="545" width="130" height="12" fill="#2563eb" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="395" y="553" fill="white" font-size="8" font-family="Arial, sans-serif" font-weight="bold">AI HANDBOOK</text>
+  
+  <rect x="390" y="530" width="120" height="12" fill="#059669" stroke="#047857" stroke-width="1"/>
+  <text x="400" y="538" fill="white" font-size="8" font-family="Arial, sans-serif" font-weight="bold">WEB DEV</text>
+  
+  <!-- Modern laptop -->
+  <rect x="400" y="610" width="80" height="50" fill="#1f2937" stroke="#374151" stroke-width="2" rx="5"/>
+  <rect x="405" y="615" width="70" height="40" fill="#000000" stroke="#4b5563" stroke-width="1" rx="3"/>
+  <circle cx="440" cy="635" r="2" fill="#60a5fa"/>
+  
+  <!-- LED desk lamp -->
+  <line x1="500" y1="400" x2="500" y2="500" stroke="#6b7280" stroke-width="4"/>
+  <circle cx="500" cy="395" r="20" fill="#fbbf24" stroke="#f59e0b" stroke-width="2" opacity="0.8"/>
+  <circle cx="500" cy="505" r="8" fill="#374151"/>
+  
+  <!-- Tech elements decoration -->
+  <circle cx="150" cy="30" r="3" fill="#60a5fa" opacity="0.8"/>
+  <circle cx="300" cy="25" r="2" fill="#34d399" opacity="0.8"/>
+  <circle cx="450" cy="35" r="2.5" fill="#fbbf24" opacity="0.8"/>
+  
+  <!-- Circuit board pattern -->
+  <rect x="100" y="20" width="8" height="2" fill="#3b82f6" opacity="0.6"/>
+  <rect x="320" y="15" width="6" height="2" fill="#10b981" opacity="0.6"/>
+  <rect x="200" y="25" width="4" height="4" fill="#f59e0b" opacity="0.6"/>
+  <line x1="110" y1="22" x2="190" y2="22" stroke="#60a5fa" stroke-width="0.5" opacity="0.4"/>
+  <line x1="210" y1="25" x2="310" y2="25" stroke="#34d399" stroke-width="0.5" opacity="0.4"/>
+  
+  <!-- Book spine details -->
+  <line x1="74" y1="60" x2="74" y2="175" stroke="#dc2626" stroke-width="0.8" opacity="0.7"/>
+  <line x1="104" y1="55" x2="104" y2="175" stroke="#2563eb" stroke-width="0.8" opacity="0.7"/>
+  <line x1="135" y1="65" x2="135" y2="175" stroke="#059669" stroke-width="0.8" opacity="0.7"/>
+  
+  <!-- Brand text -->
+  <text x="300" y="780" fill="#60a5fa" font-size="14" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">ED-TECH BOOKSTORE</text>
+  <text x="300" y="795" fill="#9ca3af" font-size="10" font-family="Arial, sans-serif" text-anchor="middle">K11 Software Solutions</text>
+</svg>

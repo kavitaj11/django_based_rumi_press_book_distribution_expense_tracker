@@ -1,0 +1,231 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<link href="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+<script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+        <link rel="stylesheet" type="text/css" href="{% static 'profile.css' %}">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/js/all.min.js" crossorigin="anonymous"></script>
+</head>
+    <body>
+        <!-- Navigation Bar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <a class="navbar-brand" href="/index">📚 Book Distribution Tracker</a>
+            <div class="navbar-nav ml-auto">
+                <a class="nav-link" href="/index">🏠 Dashboard</a>
+                <a class="nav-link" href="/manage/">📋 Manage</a>
+                <a class="nav-link" href="/weekly">📊 Charts</a>
+                <a class="nav-link" href="/manage/add/">➕ Add Record</a>
+                <a class="nav-link active" href="/profile">👤 Profile</a>
+                <a class="nav-link" href="/handleLogout">🚪 Logout</a>
+            </div>
+        </nav>
+<div class="container emp-profile">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="profile-img">
+                            {% if user.userprofile.image %}
+                                <img src="{{ user.userprofile.image.url }}" alt="Profile Photo" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid #007bff;"/>
+                            {% else %}
+                                <div style="width: 150px; height: 150px; border-radius: 50%; background-color: #f8f9fa; border: 3px solid #dee2e6; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+                                    <i class="fas fa-user" style="font-size: 60px; color: #6c757d;"></i>
+                                </div>
+                            {% endif %}
+                            <br><br>
+                            <!-- Photo upload form -->
+                            <div style="border: 2px solid #007bff; padding: 20px; border-radius: 10px; margin-top: 20px; background-color: #f8f9fa;">
+                                <h6 style="color: #007bff; margin-bottom: 15px;">Upload New Photo</h6>
+                                <form method="POST" enctype="multipart/form-data" action="{% url 'profile' %}">
+                                    {% csrf_token %}
+                                    <div style="margin-bottom: 15px;">
+                                        <input type="file" name="profile_image" accept="image/*" required style="margin-bottom: 10px; width: 100%; padding: 5px;"/>
+                                    </div>
+                                    <input type="submit" name="upload_photo" value="Upload Photo" class="btn btn-primary" style="width: 100%; padding: 10px;"/>
+                                </form>
+                                <small style="color: #666; margin-top: 10px; display: block;">Supported formats: JPG, PNG, GIF</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="profile-head">
+                                    <h5>
+                                         {{ user }}
+                                    </h5>
+                                    <h6>
+                                         {{ user.userprofile.profession }}
+                                    </h6>
+                                    {% comment %} <p class="proile-rating">RANKINGS : <span>8/10</span></p> {% endcomment %}
+                            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                                <li class="nav-item">
+                                    <a class="nav-link active" id="home-tab" data-toggle="tab" href="#home" role="tab" aria-controls="home" aria-selected="true">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    {% comment %} <a class="nav-link" id="profile-tab" data-toggle="tab" href="#profile" role="tab" aria-controls="profile" aria-selected="false">Timeline</a> {% endcomment %}
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-2">
+                        {% comment %} <input type="submit" class="profile-edit-btn" name="btnAddMore"  value"edit"> {% endcomment %}
+                        {% comment %} {% for x in add %} {% endcomment %}
+                        <div id="container">
+                        <button type="submit" class="profile-edit-btn" name="btnAddMore"><a href="{% url 'profile_edit' user.id%} "> Edit Profile </a></button>
+                        <br><br>
+                        <button type="button" class="profile-edit-btn"><a href="/index/" style="text-decoration: none; color: inherit;"> 🏠 Dashboard</a></button>
+                        </div>
+                    </div>
+                    </div>
+
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="profile-work">
+                            {% comment %} <p>WORK LINK</p>
+                            <a href="">Website Link</a><br/>
+                            <a href="">Bootsnipp Profile</a><br/>
+                            <a href="">Bootply Profile</a>
+                            <p>SKILLS</p>
+                            <a href="">Web Designer</a><br/>
+                            <a href="">Web Developer</a><br/>
+                            <a href="">WordPress</a><br/>
+                            <a href="">WooCommerce</a><br/>
+                            <a href="">PHP, .Net</a><br/> {% endcomment %}
+                        </div>
+                    </div>
+                    <div class="col-md-8">
+                        <div class="tab-content profile-tab" id="myTabContent">
+                            <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>User Id</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>{{ user }}</p>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>Name</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>{{ user.first_name }} {{ user.last_name }} </p>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>Email</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>{{ user.email }}</p>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>💰 Book Distribution Savings</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>${{ user.userprofile.Savings}}</p>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>📚 Book Distribution Income</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>${{ user.userprofile.income}}</p>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>💼 Business Role</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>{{ user.userprofile.profession }} </p>
+                                            </div>
+                                        </div>
+                                        
+                                        <hr style="margin: 20px 0;">
+                                        <h6 style="color: #007bff; margin-bottom: 15px;">📚 Book Distribution Summary</h6>
+                                        
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>📖 Total Books Distributed</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>{{ book_count|default:"0" }} books</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>💰 Total Distribution Expenses</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>${{ total_expenses|default:"0.00"|floatformat:2 }}</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>📊 Average Cost per Book</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>${{ avg_expense|default:"0.00"|floatformat:2 }}</p>
+                                            </div>
+                                        </div>
+                            </div>
+                            {% comment %} <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>Experience</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>Expert</p>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>Hourly Rate</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>10$/hr</p>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>Total Projects</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>230</p>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>English Level</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>Expert</p>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-6">
+                                                <label>Availability</label>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <p>6 months</p>
+                                            </div>
+                                        </div>
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <label>Your Bio</label><br/>
+                                        <p>Your detail description</p>
+                                    </div>
+                                </div> {% endcomment %}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+			</div>
+	</body>
+</html>
+        
